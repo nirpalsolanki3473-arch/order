@@ -166,6 +166,10 @@ The report includes:
 
 Created an interactive Power BI dashboard to communicate delivery performance and operational trends.
 
+**Dashboard Preview**
+
+![Order Delivery Performance Dashboard](https://raw.githubusercontent.com/nirpalsolanki3473-arch/order/main/Screenshot%202026-12-21%20144757.png)
+
 The dashboard is intended to help users explore:
 
 - Overall delivery performance.
